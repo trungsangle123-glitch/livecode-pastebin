@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("LiveCode")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e09ec4c538c990a720411eae1f0d6a908a2363ee")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b396a88d02a91c955fc342da5edebcf343e4e24a")]
 [assembly: System.Reflection.AssemblyProductAttribute("LiveCode")]
 [assembly: System.Reflection.AssemblyTitleAttribute("LiveCode")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

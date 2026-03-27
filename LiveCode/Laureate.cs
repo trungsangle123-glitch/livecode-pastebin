@@ -3,9 +3,8 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
-using static NobelLaureatesPastebin.Program;
 
-namespace ConsoleApp1
+namespace NobelLaureatesPastebin
 {
     public class Laureate
     {

@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "plKgDRPApc8=",
+  "dgSpecHash": "kWs9CERykf0=",
   "success": true,
-  "projectFilePath": "C:\\Users\\trung\\source\\repos\\LiveCode\\ConsoleApp1\\LiveCode.csproj",
+  "projectFilePath": "C:\\Users\\trung\\source\\repos\\livecode-pastebin\\LiveCode\\LiveCode.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\trung\\.nuget\\packages\\microsoft.extensions.configuration\\10.0.5\\microsoft.extensions.configuration.10.0.5.nupkg.sha512",
     "C:\\Users\\trung\\.nuget\\packages\\microsoft.extensions.configuration.abstractions\\10.0.5\\microsoft.extensions.configuration.abstractions.10.0.5.nupkg.sha512",
